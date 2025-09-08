@@ -1,0 +1,38 @@
+GET https://fw-teaching.fi/demo/rest/api/v1/products/
+
+###
+
+GET https://fw-teaching.fi/demo/rest/api/v1/products/1001
+
+###
+
+POST https://fw-teaching.fi/demo/rest/api/v1/products/
+Content-Type: application/json
+
+{
+    "name": "Leggings",
+    "price": 60
+}
+
+###
+
+PUT https://fw-teaching.fi/demo/rest/api/v1/products/1001
+Content-Type: application/json
+
+{
+    "name": "tank top",
+    "price": 10
+}
+
+###
+
+PATCH https://fw-teaching.fi/demo/rest/api/v1/products/1002
+Content-Type: application/json
+
+{
+    "price": 20
+}
+
+###
+
+DELETE https://fw-teaching.fi/demo/rest/api/v1/products/1003
